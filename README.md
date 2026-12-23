@@ -65,7 +65,7 @@ Bạn đã quá ngán ngẩm với những trình duyệt nặng nề ngốn s�
   
 	• Lọc Giao Diện Chuẩn Xác: Chỉ áp dụng CSS ẩn phần tử chung trên YouTube, tránh ẩn nhầm nội dung trên các trang web thông thường.
   
-	• Giao Diện Song Ngữ: Chuyển đổi tức thì giữa English và Tiếng Việt ngay trong phần Cài đặt. [1]
+	• Giao Diện Song Ngữ: Chuyển đổi tức thì giữa English và Tiếng Việt ngay trong phần Cài đặt. 
 
 📦 Technical Specs & Installation / 📦 Thông Số Kỹ Thuật & Cài Đặt
 
