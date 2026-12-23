@@ -81,6 +81,9 @@ Quick Start / Hướng Dẫn Nhanh:
 
 VI: Tải tệp tuiBrowser-0.6.2-universal-signed.apk tại mục Releases (gỡ bỏ bản cũ nếu đã cài trước đó).
 
+download
+https://github.com/dinoking-iot/tuiBrowser/releases/tag/tuiBrowser0.6.2
+
 2. EN: Allow installation from unknown sources when prompted and install the APK.
 
 VI: Cho phép cài đặt ứng dụng từ nguồn không xác định khi được hỏi và tiến hành cài đặt.
