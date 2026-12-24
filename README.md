@@ -77,12 +77,12 @@ Bạn đã quá ngán ngẩm với những trình duyệt nặng nề ngốn s�
 
 Quick Start / Hướng Dẫn Nhanh:
 
-1. EN: Download tuiBrowser-0.6.2-universal-signed.apk from the Releases section (uninstall any older test versions first).
+1. EN: Download tuiBrowser-x.x.x-universal-signed.apk from the Releases section (uninstall any older test versions first).
 
-VI: Tải tệp tuiBrowser-0.6.2-universal-signed.apk tại mục Releases (gỡ bỏ bản cũ nếu đã cài trước đó).
+VI: Tải tệp tuiBrowser-x.x.x-universal-signed.apk tại mục Releases (gỡ bỏ bản cũ nếu đã cài trước đó).
 
 download
-https://github.com/dinoking-iot/tuiBrowser/releases/tag/tuiBrowser0.6.2
+https://github.com/dinoking-iot/tuiBrowser/releases/tag/tuiBrowser0.6.6
 
 2. EN: Allow installation from unknown sources when prompted and install the APK.
 
