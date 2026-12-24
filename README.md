@@ -92,6 +92,12 @@ VI: Cho phép cài đặt ứng dụng từ nguồn không xác định khi đư
 
 VI: Mở tuiBrowser và tận hưởng trải nghiệm lướt web mượt mà, sạch quảng cáo! (Mẹo: Nếu máy đời quá cũ bị nền đen ở trang nặng, hãy bật Cài đặt → Trang web → Render nhẹ / tiết kiệm bộ nhớ). 
 
+![Mô tả ảnh](Screenshot_20261224_181659_tuiBrowser.png)
+
+
+![Mô tả ảnh](Screenshot_20261224_181712_tuiBrowser.png)
+
+
 🎨 Credits & Community / 🎨 Tác Giả & Cộng Đồng
 
 • Design & Development / Thiết kế & Phát triển: dinoking
