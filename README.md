@@ -1,14 +1,14 @@
 <div align="center">
-
-# 🌐 tuiBrowser
-
-![Platform](https://img.shields.io/static/v1?label=Platform&message=Android+5.0-16&color=3DDC84&style=for-the-badge&logo=android&logoColor=white)
-![Core](https://img.shields.io/static/v1?label=Core&message=Rust+%2B+WebView&color=DEA584&style=for-the-badge&logo=rust&logoColor=white)
-![Release](https://img.shields.io/static/v1?label=Version&message=v0.6.6&color=blue&style=for-the-badge)
-![Downloads](https://img.shields.io/static/v1?label=Arch&message=Universal+4+ABIs&color=brightgreen&style=for-the-badge)
-![Stars](https://img.shields.io/static/v1?label=Root&message=Not+Required&color=orange&style=for-the-badge)
-
+  <h1>🌐 tuiBrowser</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Platform-Android_5.0--16-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
+    <img src="https://img.shields.io/badge/Core-Rust_%2B_WebView-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
+    <img src="https://img.shields.io/badge/Version-v0.6.6-blue?style=for-the-badge" alt="Version" />
+    <img src="https://img.shields.io/badge/Arch-Universal_4_ABIs-brightgreen?style=for-the-badge" alt="Arch" />
+    <img src="https://img.shields.io/badge/Root-Not_Required-orange?style=for-the-badge" alt="Root" />
+  </p>
 </div>
+
 
 > **EN:** A lightweight open-source browser for Android that combines a Rust ad-blocking engine with system WebView for smooth performance across devices.  
 > **VI:** Trình duyệt web mã nguồn mở gọn nhẹ cho Android, kết hợp lõi chặn quảng cáo bằng Rust và WebView hệ thống giúp chạy mượt mà trên nhiều dòng máy.
@@ -52,7 +52,12 @@
 
 ---
 
-[![Download Latest APK](https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinoking-iot//tuiBrowser/releases/latest)
+<div align="center">
+  <a href="https://github.com/dinoking-iot/tuiBrowser/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest APK" />
+  </a>
+</div>
+
 
 
 ## 🤝 Community & Feedback / Cộng đồng & Phản hồi
