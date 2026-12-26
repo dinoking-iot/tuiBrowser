@@ -6,7 +6,11 @@ Tired of bloated browsers eating up your RAM, crashing on older devices, or drow
 Tiếng Việt:
 Bạn đã quá ngán ngẩm với những trình duyệt nặng nề ngốn sạch RAM, hay văng ứng dụng trên các dòng máy cũ hoặc ngập tràn quảng cáo phiền phức? Hãy trải nghiệm tuiBrowser — trình duyệt Android mã nguồn mở được tối ưu hóa cho độ tương thích cao nhất, vận hành mượt mà và dùng được ngay mà không cần root hay ADB. Kết hợp lõi chặn quảng cáo và bảo mật viết bằng Rust siêu tốc cùng giao diện Android WebView + Java thuần túy, ứng dụng loại bỏ hoàn toàn các thư viện cồng kềnh để thiết bị của bạn luôn nhanh, mát và gọn nhẹ. 
 
+---
+
 ✨ Why Choose tuiBrowser? / ✨ Tại Sao Nên Chọn tuiBrowser?
+
+---
 
 • 🚀 Zero-Bloat Architecture / Kiến Trúc Tinh Gọn, Chống Văng App:
 
@@ -44,7 +48,11 @@ Bạn đã quá ngán ngẩm với những trình duyệt nặng nề ngốn s�
   
 	• VI: Cài đặt nhanh .user.js trực tiếp từ liên kết hoặc dán mã nguồn. Trang bị Bảng thao tác nhanh 2 trang với chế độ Ép nền tối, giả lập Máy tính bàn, Video sắc nét, tạo mã QR, Dịch toàn trang, Xem mã nguồn HTML và chế độ Render nhẹ dành riêng cho các dòng máy có GPU đời cũ. 
 
+---
+
 🔥 What's New & Improved / 🔥 Điểm Nổi Bật Trong Bản Cập Nhật Mới
+
+---
 
 • EN:
 
@@ -66,7 +74,11 @@ Bạn đã quá ngán ngẩm với những trình duyệt nặng nề ngốn s�
   
 	• Giao Diện Song Ngữ: Chuyển đổi tức thì giữa English và Tiếng Việt ngay trong phần Cài đặt. 
 
+---
+
 📦 Technical Specs & Installation / 📦 Thông Số Kỹ Thuật & Cài Đặt
+
+---
 
 • Architecture / Kiến trúc CPU: Universal APK supporting all 4 ABIs (arm64-v8a, armeabi-v7a, x86_64, x86)
 
@@ -80,6 +92,8 @@ Quick Start / Hướng Dẫn Nhanh:
 
 VI: Tải tệp tuiBrowser-x.x.x-universal-signed.apk tại mục Releases (gỡ bỏ bản cũ nếu đã cài trước đó).
 
+---
+
 download
 https://github.com/dinoking-iot/tuiBrowser/releases/tag/tuiBrowser0.6.6
 
@@ -90,6 +104,8 @@ VI: Cho phép cài đặt ứng dụng từ nguồn không xác định khi đư
 3. EN: Open tuiBrowser and enjoy fast, ad-free browsing! (Tip: If a legacy ROM shows a black screen on heavy pages, enable Settings → Website → Lite Render / Memory Saver).
 
 VI: Mở tuiBrowser và tận hưởng trải nghiệm lướt web mượt mà, sạch quảng cáo! (Mẹo: Nếu máy đời quá cũ bị nền đen ở trang nặng, hãy bật Cài đặt → Trang web → Render nhẹ / tiết kiệm bộ nhớ). 
+
+---
 
 ![Mô tả ảnh](Screenshot_20261224_181659_tuiBrowser.png)
 
