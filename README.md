@@ -1,9 +1,9 @@
 # 🌐 tuiBrowser — Lightweight, Ultra-Stable Ad-Blocking Android Browser (Rust Core + Native WebView) / — Trình Duyệt Android Siêu Nhẹ, Chặn Quảng Cáo & Ổn Định Tuyệt Đối (Lõi Rust + WebView Thuần)
 
-English:
+>English:
 Tired of bloated browsers eating up your RAM, crashing on older devices, or drowning your screen in invasive ads? Meet tuiBrowser — an open-source Android browser engineered for maximum compatibility, rock-solid stability, and instant usability without root or ADB. Powered by a high-speed Rust ad-blocking & security core paired with a pure Android WebView + Java UI, it strips away heavy external frameworks so your device stays fast, cool, and clutter-free.
 
-Tiếng Việt:
+>Tiếng Việt:
 Bạn đã quá ngán ngẩm với những trình duyệt nặng nề ngốn sạch RAM, hay văng ứng dụng trên các dòng máy cũ hoặc ngập tràn quảng cáo phiền phức? Hãy trải nghiệm tuiBrowser — trình duyệt Android mã nguồn mở được tối ưu hóa cho độ tương thích cao nhất, vận hành mượt mà và dùng được ngay mà không cần root hay ADB. Kết hợp lõi chặn quảng cáo và bảo mật viết bằng Rust siêu tốc cùng giao diện Android WebView + Java thuần túy, ứng dụng loại bỏ hoàn toàn các thư viện cồng kềnh để thiết bị của bạn luôn nhanh, mát và gọn nhẹ. 
 
 ---
