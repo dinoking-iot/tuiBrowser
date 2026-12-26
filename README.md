@@ -52,6 +52,10 @@
 
 ---
 
+Download
+
+https://github.com/dinoking-iot/tuiBrowser/releases/tag/tuiBrowser0.6.6
+
 ## 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
 - **Developer / Tác giả:** dinoking
