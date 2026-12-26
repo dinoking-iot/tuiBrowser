@@ -52,7 +52,7 @@
 
 ---
 
-[![Download Latest APK](https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
+[![Download Latest APK](https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinoking-iot//tuiBrowser/releases/latest)
 
 
 ## 🤝 Community & Feedback / Cộng đồng & Phản hồi
