@@ -52,9 +52,7 @@
 
 ---
 
-Download
-
-https://github.com/dinoking-iot/tuiBrowser/releases/tag/tuiBrowser0.6.6
+[![Download Latest APK](https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 
 ## 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
