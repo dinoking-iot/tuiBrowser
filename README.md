@@ -3,7 +3,7 @@
   <p>
     <img src="https://img.shields.io/badge/Platform-Android_5.0--16-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
     <img src="https://img.shields.io/badge/Core-Rust_%2B_WebView-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
-    <img src="https://img.shields.io/badge/Version-v0.6.6-blue?style=for-the-badge" alt="Version" />
+    <img src="https://img.shields.io/github/v/release/dinoking-iot/tuiBrowser?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
     <img src="https://img.shields.io/badge/Arch-Universal_4_ABIs-brightgreen?style=for-the-badge" alt="Arch" />
     <img src="https://img.shields.io/badge/Root-Not_Required-orange?style=for-the-badge" alt="Root" />
   </p>
