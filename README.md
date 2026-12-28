@@ -27,8 +27,6 @@
 
 ## 📊 Technical Specs / Thông số kỹ thuật
 
----
-
 - **OS Support / Hệ điều hành:** Android 5.0 to 16
 - **Architecture / Kiến trúc:** Universal (4 ABIs)
 - **Tab Limit / Giới hạn thẻ:** Up to 12 active tabs (Tối đa 12 thẻ mở)
@@ -37,8 +35,6 @@
 ---
 
 ## ✨ Key Highlights / Điểm nổi bật
-
----
 
 - **Crash-Free Startup / Khởi chạy ổn định:** Uses native interface components instead of heavy external libraries to prevent sudden exits on older phones. *(Dùng khung giao diện gốc thay cho thư viện ngoài, giảm tình trạng thoát đột ngột trên thiết bị đời cũ.)*
 - **Instant Ad Filtering / Lọc quảng cáo tức thì:** Blocks marketing banners, trackers, and pop-up windows out of the box. *(Chặn nội dung tiếp thị, mã theo dõi và cửa sổ tự bật lên ngay sau khi cài đặt.)*
@@ -49,8 +45,6 @@
 ---
 
 ## 🚀 Installation Guide / Hướng dẫn cài đặt
-
----
 
 1. **Download Package / Tải gói cài đặt:** Uninstall older test builds if present, then grab the latest file from the **Releases** section on the right sidebar. *(Gỡ bản thử nghiệm cũ nếu có, sau đó tải tệp mới nhất ở mục Releases phía cột bên phải.)*
 2. **Allow Permissions / Cấp quyền cho phép:** Enable installation from unknown sources when prompted by your device. *(Bật tùy chọn cài đặt ứng dụng từ nguồn không xác định khi hệ thống yêu cầu.)*
